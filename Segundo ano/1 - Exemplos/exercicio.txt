@@ -1,0 +1,36 @@
+for(int i = 0; i < ordem;i++){
+            for(int j = 0;j < ordem;j++){
+               mat[i][j] = 1; 
+            }
+        }
+        for(int m = 1, aux = 1;m < mat.length aux; m++){
+            for(int n = 1; n < mat.length - 1; n++){
+                aux++;
+		mat[m][n] = aux;
+            }
+        }
+        for(int a = 2; a < mat.length - 2; a++){
+            for(int b = 2; b < mat.length -2; b++){
+                mat[a][b] = 3;
+            }
+        }
+
+
+
+////
+for(int i = 0; i < ordem;i++){
+            for(int j = 0;j < ordem;j++){
+               mat[i][j] = 1; 
+            }
+        }
+        int aux = mat.length, aux2 = 2;
+        while (aux != aux2) {
+            for (int m = 1; m < mat.length; m++) {
+                for (int n = 1; n < mat.length; n++) {
+                    mat[m][n] = aux2;
+                }
+                aux2++;
+                aux--;
+            }
+        }
+           
